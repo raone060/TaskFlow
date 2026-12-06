@@ -78,6 +78,9 @@ uvicorn app.main:app --reload
 
 # 5. Run the tests (in a second terminal, after activating the venv)
 pytest
+
+# 6. Lists each test with its result
+pytest -v
 ```
 
 ### Windows (PowerShell)
